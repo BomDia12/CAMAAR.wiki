@@ -9,16 +9,16 @@
 ## Funcionalidade
 ### Geração do relatório de administrador
 1. Elaboração do Cucumber correspondente a funcionalidade
-- Arthur
+   - Arthur
 2. Geração de testes para model MemberCClass
-- Arthur, Gabriel e Venzi
+   - Arthur, Gabriel e Venzi
 3. Criação da model MemberCClass
-- Arthur, Nícolas
+   - Arthur, Nícolas
 4. Geração de testes referentes ao método class_grades para controller Classes
-- Venzi e Nícolas
+   - Venzi e Nícolas
 5. Implementação do método class_grades, que retorna a média de todas as turmas por disciplina
-- Venzi, Arthur e Nícolas
+   - Venzi, Arthur e Nícolas
 6. Elaboração de testes unitários no frontend
-- Arthur, Venzi e Gabriel
+   - Arthur, Venzi e Gabriel
 7. Implementação da interface visual
-- Arthur, Gabriel
+   - Arthur, Gabriel
