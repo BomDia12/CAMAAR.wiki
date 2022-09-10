@@ -1,5 +1,5 @@
 # Projeto CAMAAR
-## Realizar a 
+## Realizar a implementação de um sistema de avaliação de atividades acadêmicas do CIC.
 
 ### 200042696 - Pedro Venzi
 ### 200049038 - Gabriel Cruz - Product Owner
