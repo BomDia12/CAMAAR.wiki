@@ -22,3 +22,5 @@
    - Arthur, Venzi e Gabriel
 7. Implementação da interface visual
    - Arthur, Gabriel
+
+Para a realização do trabalho, foi implementada a programação em pares visando o aumento da qualidade do código.
